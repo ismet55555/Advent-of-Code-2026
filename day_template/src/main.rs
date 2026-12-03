@@ -5,12 +5,12 @@
 #![allow(dead_code)]
 
 use anyhow::Result;
+use itertools::Itertools;
 use log::{debug, error, info, warn};
+use std::collections::*; // HashMap, HashSet, etc
 use std::fs;
 use std::fs::File;
-use std::io::prelude::*;
-use std::collections::*;  // HashMap, HashSet, etc
-use itertools::Itertools;  // tuple_windows, combinations, sorted, minmax, etc
+use std::io::prelude::*; // tuple_windows, combinations, sorted, minmax, etc
 
 //////////////////////////////////////////////////////////////////////////////
 
@@ -25,6 +25,7 @@ fn load_text_file(filepath: &str) -> String {
 
     contents
 }
+
 //////////////////////////////////////////////////////////////////////////////
 
 /// Part 1 Calculations
@@ -32,6 +33,8 @@ fn part_1(input: String) -> i32 {
     println!("{}", input);
     11
 }
+
+//////////////////////////////////////////////////////////////////////////////
 
 /// Part 2 Calculations
 fn part_2(input: String) -> i32 {
