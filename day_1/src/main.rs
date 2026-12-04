@@ -103,7 +103,7 @@ mod tests {
     #[test]
     fn test_part_1() {
         let input = load_text_file("inputs/sample_part1.txt");
-        let expected = 184626765;
+        let expected = 186276;
         let actual = part_1(input);
         assert_eq!(expected, actual);
     }

@@ -70,3 +70,12 @@ Run `bacon`:
 ```sh
 bacon --all-features --job clippy
 ```
+
+## Pre-commit Hook Checks
+
+Install `pre-commit` and enable the hooks:
+
+```sh
+uv tool install pre-commit   # or: pipx install pre-commit
+pre-commit install
+```

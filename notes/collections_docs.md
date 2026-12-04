@@ -143,9 +143,14 @@ Choose by need, avoid random order, and skip extra lookups.
 - **Swap in a faster hasher for hot loops.** The default hasher is slow.
   `FxHashMap` from the `rustc-hash` crate is a drop-in replacement.
 - **Use a `Vec` for dense grids.** A `Vec<Vec<T>>` indexed by row and column
-  beats a `HashMap` when every cell is filled.
+  beats a `HashMap` when every cell is filled. Access patterns:
+  - Grid `Vec<Vec<T>>`: `grid[row][col]`. Panics if the index is out of range.
+  - List of points `Vec<(usize, usize)>`: `for p in &points {}`
+  - Map `HashMap<(usize, usize), T>`: `map.get(&(row, col))`. Returns
+    `Option<&T>`, so a missing key gives `None` instead of a panic.
 - **Pick `BTreeMap` for "next bigger" questions.** `range` finds the
   nearest key above or below a value without scanning.
+
 
 ## Cheat sheet
 
@@ -232,3 +237,7 @@ let word_lengths: HashMap<_, _> = ["hi", "hey"]
     .map(|w| (*w, w.len()))
     .collect();
 ```
+
+## Working with Grids
+
+HERE
