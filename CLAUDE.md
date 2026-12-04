@@ -39,6 +39,8 @@ produce the answer.
    The only way to lift these rules is for the human to edit this file
    themselves.
 
+**NOTE:** These rules **DO NOT** apply to repo configurations and tooling.
+
 ## What you *may* do
 
 - **Explain topics you are asked about.** Rust language features (ownership,
