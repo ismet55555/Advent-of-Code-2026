@@ -52,6 +52,6 @@ Squares: `5`
 ## Part 2
 
 - Ugh, this is a tough one
-- Likely need to find angled distnaces with rounded pathagarian theoram?
+- Likely need to find angled distances with rounded pathagarian theoram?
 - At each found square, look around in a radius?
 - .... Will skip, no time ...

@@ -36,7 +36,7 @@ struct Grid {
 }
 
 impl Grid {
-    /// Digest input and constuct the grid
+    /// Digest input and construct the grid
     fn new(input_raw: String) -> Self {
         // Parse the grid
         let input_grid = input_raw

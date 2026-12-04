@@ -53,8 +53,8 @@ Here are a few more examples:
 ## Part 2
 
 - Stupid elves and their broken keyboards
-- Rearange the order of the given colors in existing program instuctions
-- Get the instruction that would cause it to move the furtherst
+- Rearange the order of the given colors in existing program instructions
+- Get the instruction that would cause it to move the furthest
   - `o` --> `o` is 6 but next one may not have `o` so
     must settle for `r` which is 5
 - so for example `rybryb` --> `rrbbyy` = total distance of 32

@@ -47,11 +47,11 @@ fn parse_new_lines_into_vectors(input: String) -> Vec<Vec<i32>> {
 
 - `itertools`
 - `regex`
-  - Can use named capture groups to later refernce
+  - Can use named capture groups to later reference
 
 ```rust
   let re = Regex::new(r"<SOME REGEX> x=(?P<x1>[-]?\d+), .....").unwrap();
-  let caputures = re.captures(line).unwrap();
+  let captures = re.captures(line).unwrap();
   let my_point = Pos {
     x: captures["x1"].parse().unwrap(),
     y: captures["y1"].parse().unwrap(),

@@ -31,7 +31,7 @@ Run with debug logging on:
 RUST_LOG=debug cargo run -q
 ```
 
-Running it continously to watch changes:
+Running it continuously to watch changes:
 
 ```sh
 cd day_x
@@ -48,7 +48,7 @@ cd day_x
 cargo test -q
 ```
 
-Running continous tests to monitor changes:
+Running continuous tests to monitor changes:
 
 ```sh
 cd day_x
