@@ -1,5 +1,7 @@
 # Scribbles and Notes for This Day
 
+<https://adventofcode.com/2026/day/3>
+
 ## Part 1
 
 - It's a grid problem

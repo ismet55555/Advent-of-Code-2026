@@ -10,7 +10,8 @@ use log::{debug, error, info, warn};
 use std::collections::*; // HashMap, HashSet, etc
 use std::fs;
 use std::fs::File;
-use std::io::prelude::*; // tuple_windows, combinations, sorted, minmax, etc
+use std::io::prelude::*;
+use std::time::Instant; // tuple_windows, combinations, sorted, minmax, etc
 
 //////////////////////////////////////////////////////////////////////////////
 
@@ -54,13 +55,23 @@ fn main() -> Result<()> {
         })
         .init();
 
+    let start_time = Instant::now();
     let part_1_input = load_text_file("inputs/sample_part1.txt");
     let part_1_output = part_1(part_1_input);
-    println!("Part 1: {}\n\n", part_1_output);
+    println!(
+        "Part 1: {} ({:.4} sec)\n\n",
+        part_1_output,
+        start_time.elapsed().as_secs_f64()
+    );
 
+    let start_time = Instant::now();
     let part_2_input = load_text_file("inputs/sample_part2.txt");
     let part_2_output = part_2(part_2_input);
-    println!("Part 2: {}", part_2_output);
+    println!(
+        "Part 2: {} ({:.4} sec)\n\n",
+        part_2_output,
+        start_time.elapsed().as_secs_f64()
+    );
 
     Ok(())
 }
